@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thread Corner: Demo Clothing Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Thread Corner</h1>
+    <button id="openCart">Cart (<span id="count">0</span>)</button>
+  </header>
+  <p class="note">Demo project. No real products or payments.</p>
+  <main>
+    <div class="toolbar">
+      <input id="search" type="search" placeholder="Search clothes" aria-label="Search">
+      <select id="category" aria-label="Category">
+        <option>All</option><option>Men</option><option>Women</option><option>Kids</option>
+      </select>
+      <select id="sort" aria-label="Sort">
+        <option value="">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option>
+      </select>
+    </div>
+    <div id="products" class="grid"></div>
+  </main>
+  <dialog id="cart">
+    <h2>Your cart</h2>
+    <ul id="items"></ul>
+    <p><strong id="total"></strong></p>
+    <button id="checkout">Place demo order</button>
+    <button id="close" class="secondary">Close</button>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>

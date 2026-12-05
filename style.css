@@ -1,0 +1,19 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #faf8f5; color: #222; }
+header { display: flex; justify-content: space-between; align-items: center; padding: 8px 16px; background: #fff; border-bottom: 1px solid #ddd; position: sticky; top: 0; }
+h1 { font-size: 1.4rem; }
+.note { text-align: center; color: #666; }
+main { max-width: 960px; margin: auto; padding: 0 16px 32px; }
+.toolbar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.toolbar input { flex: 1; min-width: 180px; }
+input, select, button { font: inherit; padding: 8px 12px; border: 1px solid #bbb; border-radius: 6px; }
+button { background: #222; color: #fff; cursor: pointer; }
+button.secondary { background: #fff; color: #222; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
+.product { background: #fff; border: 1px solid #ddd; border-radius: 8px; padding: 12px; display: flex; flex-direction: column; gap: 8px; }
+.product h2 { font-size: 1rem; margin: 0; flex: 1; }
+.art { font-size: 4rem; text-align: center; border-radius: 6px; padding: 24px 0; }
+dialog { width: min(440px, 92vw); border: 1px solid #ccc; border-radius: 10px; }
+dialog ul { list-style: none; padding: 0; }
+dialog li { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+dialog li span { flex: 1; }
